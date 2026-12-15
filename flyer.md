@@ -82,7 +82,7 @@ opportunity to ask questions and discuss about these kind of things.
 Allright, clone Django from **github.com/django/django** and make some
 awesome pull requests. Links to the bug tracker and important
 information about contribution can be found on
-**github.com/gitaarik/django-sprint**. Also join in to the
+**github.com/rikwandersdev/django-sprint**. Also join in to the
 `#django-sprint` IRC channel on freenode.
 
 There are four core developers present during the sprint:
